@@ -1,0 +1,32 @@
+[0.761s] Invoking command in '/home/naoki/ros2_ws/src/mypkg': PYTHONPATH=/home/naoki/ros2_ws/build/mypkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/naoki/ros2_ws/install/mypkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/mypkg build --build-base /home/naoki/ros2_ws/build/mypkg/build install --record /home/naoki/ros2_ws/build/mypkg/install.log --single-version-externally-managed install_data
+[0.909s] running egg_info
+[0.909s] creating ../../build/mypkg/mypkg.egg-info
+[0.919s] writing ../../build/mypkg/mypkg.egg-info/PKG-INFO
+[0.919s] writing dependency_links to ../../build/mypkg/mypkg.egg-info/dependency_links.txt
+[0.919s] writing requirements to ../../build/mypkg/mypkg.egg-info/requires.txt
+[0.919s] writing top-level names to ../../build/mypkg/mypkg.egg-info/top_level.txt
+[0.919s] writing manifest file '../../build/mypkg/mypkg.egg-info/SOURCES.txt'
+[0.938s] reading manifest file '../../build/mypkg/mypkg.egg-info/SOURCES.txt'
+[0.938s] writing manifest file '../../build/mypkg/mypkg.egg-info/SOURCES.txt'
+[0.939s] running build
+[0.939s] running build_py
+[0.939s] creating /home/naoki/ros2_ws/build/mypkg/build
+[0.939s] creating /home/naoki/ros2_ws/build/mypkg/build/lib
+[0.939s] creating /home/naoki/ros2_ws/build/mypkg/build/lib/mypkg
+[0.939s] copying mypkg/__init__.py -> /home/naoki/ros2_ws/build/mypkg/build/lib/mypkg
+[0.940s] running install
+[0.943s] running install_lib
+[0.953s] creating /home/naoki/ros2_ws/install/mypkg/lib/python3.12/site-packages/mypkg
+[0.953s] copying /home/naoki/ros2_ws/build/mypkg/build/lib/mypkg/__init__.py -> /home/naoki/ros2_ws/install/mypkg/lib/python3.12/site-packages/mypkg
+[0.954s] byte-compiling /home/naoki/ros2_ws/install/mypkg/lib/python3.12/site-packages/mypkg/__init__.py to __init__.cpython-312.pyc
+[0.954s] running install_data
+[0.954s] creating /home/naoki/ros2_ws/install/mypkg/share/ament_index
+[0.954s] creating /home/naoki/ros2_ws/install/mypkg/share/ament_index/resource_index
+[0.954s] creating /home/naoki/ros2_ws/install/mypkg/share/ament_index/resource_index/packages
+[0.955s] copying resource/mypkg -> /home/naoki/ros2_ws/install/mypkg/share/ament_index/resource_index/packages
+[0.955s] copying package.xml -> /home/naoki/ros2_ws/install/mypkg/share/mypkg
+[0.955s] running install_egg_info
+[0.965s] Copying ../../build/mypkg/mypkg.egg-info to /home/naoki/ros2_ws/install/mypkg/lib/python3.12/site-packages/mypkg-0.0.0-py3.12.egg-info
+[0.966s] running install_scripts
+[1.035s] writing list of installed files to '/home/naoki/ros2_ws/build/mypkg/install.log'
+[1.052s] Invoked command in '/home/naoki/ros2_ws/src/mypkg' returned '0': PYTHONPATH=/home/naoki/ros2_ws/build/mypkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/naoki/ros2_ws/install/mypkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/mypkg build --build-base /home/naoki/ros2_ws/build/mypkg/build install --record /home/naoki/ros2_ws/build/mypkg/install.log --single-version-externally-managed install_data
